@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "meymen-mc.aternos.me",
+    "ip": "meymenmc.aternos.me",
     "port": 36478,
     "version": "",
     "try-creative": false
